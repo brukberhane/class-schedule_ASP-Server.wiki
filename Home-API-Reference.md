@@ -7,9 +7,7 @@ This is where we'll write down the API reference to explain the possible endpoin
 ### List Schedules (`/api/Schedule`) route
 This route returns the a the List of Class Schedules that were generated from the file gotten from HiLCoE
 https://hilcoe-class-schedule.herokuapp.com/api/Schedule
-```
-["1802C & 1801","1802A","1802B","1801","1802C","DRB1901","DRB1902A","DRB1902B","DRB2002","Merge1","2001A","2001B","Merge2","Merge3","Merge4","DRB2101","DRB2102A","DRB2102B","DRBSE2102A","DRBSE2102B","DRB2103","DRBSE2103","DataMngBC","DataMngAC","DRBSE2101"]
-```
+`["1802C & 1801","1802A","1802B","1801","1802C","DRB1901","DRB1902A","DRB1902B","DRB2002","Merge1","2001A","2001B","Merge2","Merge3","Merge4","DRB2101","DRB2102A","DRB2102B","DRBSE2102A","DRBSE2102B","DRB2103","DRBSE2103","DataMngBC","DataMngAC","DRBSE2101"]`
 
 ### Get a specific schedule (`/api/Schedule/{batch}`) route
 This route returns the schedule data for a specific batch
